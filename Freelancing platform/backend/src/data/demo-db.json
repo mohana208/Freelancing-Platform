@@ -1,0 +1,2132 @@
+{
+  "users": [
+    {
+      "id": "client-1",
+      "name": "Aarav Mehta",
+      "email": "client@example.com",
+      "password": "$2a$10$TsrTtprXJxXFlVuf5IEZUulavyxv3.FzTpgBZsAmbdPQdokTuVyAu",
+      "role": "client",
+      "skills": [],
+      "experienceLevel": "Intermediate",
+      "completedProjects": 4,
+      "rating": 4.8,
+      "earnings": 0,
+      "portfolio": [],
+      "hiringHistory": 6
+    },
+    {
+      "id": "freelancer-1",
+      "name": "Riya Sharma",
+      "email": "riya@example.com",
+      "password": "$2a$10$TsrTtprXJxXFlVuf5IEZUulavyxv3.FzTpgBZsAmbdPQdokTuVyAu",
+      "role": "freelancer",
+      "skills": [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "MongoDB",
+        "Figma"
+      ],
+      "experienceLevel": "Expert",
+      "completedProjects": 5,
+      "rating": 4.7,
+      "earnings": 185000,
+      "portfolio": [
+        "SaaS dashboard",
+        "Healthcare booking UI"
+      ]
+    },
+    {
+      "id": "freelancer-2",
+      "name": "Vikram Patel",
+      "email": "vikram@example.com",
+      "password": "$2a$10$TsrTtprXJxXFlVuf5IEZUulavyxv3.FzTpgBZsAmbdPQdokTuVyAu",
+      "role": "freelancer",
+      "skills": [
+        "Figma",
+        "UI Design",
+        "Branding",
+        "Communication"
+      ],
+      "experienceLevel": "Intermediate",
+      "completedProjects": 2,
+      "rating": 4.2,
+      "earnings": 92000,
+      "portfolio": [
+        "Fintech redesign",
+        "Startup brand kit"
+      ]
+    },
+    {
+      "id": "freelancer-3",
+      "name": "Neha Iyer",
+      "email": "neha@example.com",
+      "password": "$2a$10$TsrTtprXJxXFlVuf5IEZUulavyxv3.FzTpgBZsAmbdPQdokTuVyAu",
+      "role": "freelancer",
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 1,
+      "rating": 4,
+      "earnings": 43000,
+      "portfolio": [
+        "Landing page build"
+      ],
+      "updatedAt": "2026-04-14T08:02:25.583Z"
+    },
+    {
+      "id": "4d1af797-db72-4a3a-ae45-920327b9475b",
+      "name": "Lohitha Rompicherla",
+      "email": "lohitha_rompicharla@srmap.edu.in",
+      "password": "$2a$10$V2SftphcMaGuck.mUNYzIeNKxff75dXfx0Y1xOfqtVdcivr9FHJb6",
+      "role": "client",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "MySQL",
+        "Git",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Tools",
+        "VS Code",
+        "DSA",
+        "OOPS"
+      ],
+      "experienceLevel": "Intermediate",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776272826914-L_Resume-(1).pdf",
+      "resumeOriginalName": "L_Resume (1).pdf",
+      "resumeData": {
+        "rawText": "Lohitha Rompicherla\n +91 7680913592 | lohitharompicherla@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nMotivated B.Tech Computer Science (AIML) student with strong foundations in programming, databases, and problem\nsolving. Skilled in Python, SQL, and Machine Learning, with hands-on experience in NLP projects and Salesforce CRM\nautomation. Passionate about building real-world applications and applying data-driven solutions to practical problems.\nExperience\nSoftware Intern — Salesforce Virtual / RemoteMay 2025 – Jul 2025\nSmartBridge (SRM University AP Collaboration)\n\n• Assisted in designing and automating CRM workflows to improve operational efficiency.\n\n• Customized Salesforce objects, page layouts, and automation features for business use cases.\n\n• Supported data handling and integration tasks to enhance system performance and reliability.\n\n• Gained hands-on experience with real-time project development and team collaboration.\nProjects\nSmartwatch Sentiment AnalyzerPython, NLP, BERT, Flask\n\n• Developed a sentiment analysis system to classify smartwatch reviews as positive, negative, or neutral.\n\n• Implemented machine learning and Transformer-based models (BERT) for accurate text classification.\n\n• Built a Flask web application to enable real-time sentiment prediction for user-submitted reviews.\n\n• Applied text preprocessing techniques including tokenization, stop-word removal, and embeddings.\nLoan Prediction SystemPython, Machine Learning\n\n• Developed a supervised machine learning model to predict loan approval decisions using historical applicant data.\n\n• Performed data cleaning, feature selection, and model training to improve predictive performance.\n\n• Evaluated model effectiveness using accuracy, precision, recall, and F1-score metrics.\nPlagiarism Checker & Document AnalyzerPython, NLP\n\n• Designed a document analysis tool to detect plagiarism using text preprocessing and similarity measurement\ntechniques.\n\n• Implemented tokenization, normalization, and vectorization to compare documents efficiently.\n\n• Generated similarity scores to identify duplicate or overlapping content across multiple documents.\nRestaurant Management SystemSQL, DBMS\n\n• Designed and implemented a relational database system to manage menu items, orders, customer details, and billing\noperations.\n\n• Created normalized schemas and ER diagrams to ensure data integrity and scalability.\n\n• Optimized SQL queries to improve data retrieval speed and reporting efficiency.\nSalesforce CRM AutomationSalesforce, Flows\n\n• Implemented CRM workflow automations to reduce manual effort and enhance operational efficiency.\n\n• Customized Salesforce objects, page layouts, and flows to support end-to-end customer lifecycle management.\n\n• Improved data accuracy and process consistency through automated validation and process flows.\nEducation\nSRM University AP, Amaravati2023 – 2027\nB.Tech in Computer Science & Engineering (AIML) – CGPA: 7.90\nSkills\nTechnical SkillsSoft Skills\nLanguages: Python, C++, Java, C, SQL\nWeb: HTML, CSS, JavaScript\nDatabases: MySQL\nTools: Git, VS Code, Salesforce\nConcepts: DSA, OOPS, ML, DBMS, OS, CN, Generative AI\nTeamwork\nCommunication\nProblem Solving\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "MySQL",
+          "Git",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Tools",
+          "VS Code",
+          "DSA",
+          "OOPS"
+        ],
+        "projects": [
+          "Smartwatch Sentiment AnalyzerPython, NLP, BERT, Flask",
+          "Loan Prediction SystemPython, Machine Learning",
+          "Plagiarism Checker & Document AnalyzerPython, NLP",
+          "Restaurant Management SystemSQL, DBMS",
+          "Salesforce CRM AutomationSalesforce, Flows"
+        ],
+        "education": [
+          "SRM University AP, Amaravati2023 – 2027 B.Tech in Computer Science & Engineering (AIML) – CGPA: 7.90"
+        ],
+        "experience": [
+          "Software Intern — Salesforce Virtual / RemoteMay 2025 – Jul 2025",
+          "SmartBridge (SRM University AP Collaboration)"
+        ],
+        "name": "Lohitha Rompicherla",
+        "email": "lohitharompicherla@srmap.edu.in",
+        "phone": "+91 7680913592",
+        "experienceLevel": "Intermediate"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 15,
+          "matchPercentage": 15,
+          "matchedSkills": [],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Strong web dev fit"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:07:12.910Z",
+      "updatedAt": "2026-04-16T05:48:58.888Z"
+    },
+    {
+      "id": "1d9c942d-82ba-4838-b28f-f327efcb9433",
+      "name": "Client Test",
+      "email": "c1776273237192@example.com",
+      "password": "$2a$10$b85O/bu5xXn2zoTfcRlOhO/hjJF3nHmvtAznA2/uHb1b555ZbQchK",
+      "role": "client",
+      "skills": [],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "",
+      "resumeOriginalName": "",
+      "resumeData": {
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "experience": [],
+        "name": "",
+        "email": "",
+        "phone": "",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:13:57.320Z"
+    },
+    {
+      "id": "093f68f8-6bb6-456f-a65c-ca4aecad920c",
+      "name": "Freelancer Test",
+      "email": "f1776273237340@example.com",
+      "password": "$2a$10$d5nRd6l0M5sZouNuKJoDt.NkLqbyh54cNPBvkYQ26YSOxLZOe3qou",
+      "role": "freelancer",
+      "skills": [],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "",
+      "resumeOriginalName": "",
+      "resumeData": {
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "experience": [],
+        "name": "",
+        "email": "",
+        "phone": "",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:13:57.479Z"
+    },
+    {
+      "id": "f908d1da-5495-49e0-be3a-b7570614e247",
+      "name": "Client Test",
+      "email": "client_test@example.com",
+      "password": "$2a$10$h64zVdDCfAOLejjP0tBhvegQbXYT/RtvYMsZjcVsMolkETihpbApy",
+      "role": "client",
+      "skills": [
+        "React",
+        "Node.js"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "",
+      "resumeOriginalName": "",
+      "resumeData": {
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "experience": [],
+        "name": "",
+        "email": "",
+        "phone": "",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 27,
+          "matchPercentage": 27,
+          "matchedSkills": [
+            "React"
+          ],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "React",
+            "Node.js"
+          ],
+          "recommendationReason": "Matched on React"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:20:00.876Z",
+      "updatedAt": "2026-04-15T18:56:32.121Z"
+    },
+    {
+      "id": "b5b98d92-5afc-45bb-90fa-11a15fc765f3",
+      "name": "Tejasree Kukkadapu",
+      "email": "tejasree_kukkadapu@srmap.edu.in",
+      "password": "$2a$10$nbYQOxc15iNYCmnJHJNb6uQLqlTsx4AarwBJgpWYyQsDGDL4XUzPq",
+      "role": "freelancer",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "PHP",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Apex",
+        "LWC",
+        "Visualforce",
+        "Data Structures"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776274746964-T_resume-(7).pdf",
+      "resumeOriginalName": "T_resume (7).pdf",
+      "resumeData": {
+        "rawText": "Tejasree Kukkadapu\n +91 9701569596 | tejasreekukkadapu@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nComputer Science student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in Java,\nPython, and SQL. Experienced in developing AI-based and web applications, and eager to apply skills in real-world\nsoftware development.\nExperience\nSalesforce Virtual InternRemote, India\nSmartBridgeMay 2025 – Jul 2025\n\n• Designed and configured custom objects, automation flows, validation rules, and dashboards to enhance workflow efficiency\nand data visibility within Salesforce.\n\n• Implemented Salesforce security model, including profiles, permission sets, and role hierarchy across user access and data\nintegrity across the system.\n\n• Developed mini end-to-end CRM application using Lightning App Builder and automation tools to simulate real business\nprocesses.\nProjects\nAutomated Resume Screening System | Python, NLP, GenAI, Flask\n\n• Built a Generative AI–powered system to analyze and screen unstructured resume text using NLP-based semantic feature\nextraction.\n\n• Integrated the model into a Flask web application and evaluated performance using accuracy, precision, recall, and F1-score.\nCrop Production Prediction System Using ML | Python, Machine Learning\n\n• Developed a Decision Tree regression model to predict crop production for selected districts of Andhra Pradesh, including\ndata cleaning, feature encoding, and model tuning.\n\n• Evaluated model performance using R2, MAE, RMSE, MAPE, and SMAPE metrics while minimizing overfitting through\nparameter optimization.\nPlagiarism Checker & Document Analyzer | Python\n\n• Designed a Python-based tool to detect plagiarism by comparing content similarity across multiple documents.\n\n• Added document analytics features including word count, keyword density, and structural content analysis.\nInterior Design Website | HTML, CSS, PHP, SQL\n\n• Developed a responsive website featuring a design gallery, contact forms, and client feedback modules.\n\n• Implemented backend functionality using PHP and SQL for data handling and user interaction management.\nRestaurant Management System | DBMS, SQL, ER Modeling\n\n• Developed a DBMS-based system to automate reservations, order processing, and payment management.\n\n• Designed ER diagrams, normalized the database to Third Normal Form (3NF), and implemented optimized SQL queries.\nHandsmen Thread | Salesforce, Flows, Apex, Visualforce, LWC\n\n• Developed and customized CRM solutions using Salesforce tools including Apex, Lightning WebComponents(LWC),and\nFlows.\n\n• Automated business processes such as lead management and data workflows, improving efficiency and reducing manual effort.\nEducation\nSRM University, AmaravatiAndhra Pradesh, India\nBachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027\nSkills\nTechnical SkillsSoft Skills\nLanguages: C++, Python, Java\nWeb: HTML, CSS, JavaScript, PHP\nDatabases: SQL,DBMS\nTechnologies: SQL, VS Code, GitHub\nConcepts: Data Structures & Algorithms, AIML\nCommunication\nTeamwork\nProblem Solving\nAdaptability\nTime Management\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential\nDeloitte Cyber Security Virtual InternshipView Credential\nDeloitte Data Analytics Virtual InternshipView Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "PHP",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Apex",
+          "LWC",
+          "Visualforce",
+          "Data Structures"
+        ],
+        "projects": [
+          "Automated Resume Screening System",
+          "Crop Production Prediction System Using ML",
+          "Plagiarism Checker & Document Analyzer",
+          "Interior Design Website",
+          "Restaurant Management System",
+          "Handsmen Thread"
+        ],
+        "education": [
+          "SRM University, AmaravatiAndhra Pradesh, India Bachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027"
+        ],
+        "experience": [
+          "Salesforce Virtual InternRemote, India SmartBridgeMay 2025 – Jul 2025"
+        ],
+        "name": "Tejasree Kukkadapu",
+        "email": "tejasreekukkadapu@srmap.edu.in",
+        "phone": "+91 9701569596",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:39:10.663Z",
+      "updatedAt": "2026-04-15T17:42:01.904Z"
+    },
+    {
+      "id": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "name": "Tejasree Kukkadapu",
+      "email": "swathithanmai_balusupati@srmap.edu.in",
+      "password": "$2a$10$nbXZBCi.W9YoFG6iJ3b.Uej9GYUZOCwe68plmTFeKyFBGPBoOmcHC",
+      "role": "client",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "PHP",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Apex",
+        "LWC",
+        "Visualforce",
+        "Data Structures"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776274968896-T_resume-(7).pdf",
+      "resumeOriginalName": "T_resume (7).pdf",
+      "resumeData": {
+        "rawText": "Tejasree Kukkadapu\n +91 9701569596 | tejasreekukkadapu@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nComputer Science student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in Java,\nPython, and SQL. Experienced in developing AI-based and web applications, and eager to apply skills in real-world\nsoftware development.\nExperience\nSalesforce Virtual InternRemote, India\nSmartBridgeMay 2025 – Jul 2025\n\n• Designed and configured custom objects, automation flows, validation rules, and dashboards to enhance workflow efficiency\nand data visibility within Salesforce.\n\n• Implemented Salesforce security model, including profiles, permission sets, and role hierarchy across user access and data\nintegrity across the system.\n\n• Developed mini end-to-end CRM application using Lightning App Builder and automation tools to simulate real business\nprocesses.\nProjects\nAutomated Resume Screening System | Python, NLP, GenAI, Flask\n\n• Built a Generative AI–powered system to analyze and screen unstructured resume text using NLP-based semantic feature\nextraction.\n\n• Integrated the model into a Flask web application and evaluated performance using accuracy, precision, recall, and F1-score.\nCrop Production Prediction System Using ML | Python, Machine Learning\n\n• Developed a Decision Tree regression model to predict crop production for selected districts of Andhra Pradesh, including\ndata cleaning, feature encoding, and model tuning.\n\n• Evaluated model performance using R2, MAE, RMSE, MAPE, and SMAPE metrics while minimizing overfitting through\nparameter optimization.\nPlagiarism Checker & Document Analyzer | Python\n\n• Designed a Python-based tool to detect plagiarism by comparing content similarity across multiple documents.\n\n• Added document analytics features including word count, keyword density, and structural content analysis.\nInterior Design Website | HTML, CSS, PHP, SQL\n\n• Developed a responsive website featuring a design gallery, contact forms, and client feedback modules.\n\n• Implemented backend functionality using PHP and SQL for data handling and user interaction management.\nRestaurant Management System | DBMS, SQL, ER Modeling\n\n• Developed a DBMS-based system to automate reservations, order processing, and payment management.\n\n• Designed ER diagrams, normalized the database to Third Normal Form (3NF), and implemented optimized SQL queries.\nHandsmen Thread | Salesforce, Flows, Apex, Visualforce, LWC\n\n• Developed and customized CRM solutions using Salesforce tools including Apex, Lightning WebComponents(LWC),and\nFlows.\n\n• Automated business processes such as lead management and data workflows, improving efficiency and reducing manual effort.\nEducation\nSRM University, AmaravatiAndhra Pradesh, India\nBachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027\nSkills\nTechnical SkillsSoft Skills\nLanguages: C++, Python, Java\nWeb: HTML, CSS, JavaScript, PHP\nDatabases: SQL,DBMS\nTechnologies: SQL, VS Code, GitHub\nConcepts: Data Structures & Algorithms, AIML\nCommunication\nTeamwork\nProblem Solving\nAdaptability\nTime Management\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential\nDeloitte Cyber Security Virtual InternshipView Credential\nDeloitte Data Analytics Virtual InternshipView Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "PHP",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Apex",
+          "LWC",
+          "Visualforce",
+          "Data Structures"
+        ],
+        "projects": [
+          "Automated Resume Screening System",
+          "Crop Production Prediction System Using ML",
+          "Plagiarism Checker & Document Analyzer",
+          "Interior Design Website",
+          "Restaurant Management System",
+          "Handsmen Thread"
+        ],
+        "education": [
+          "SRM University, AmaravatiAndhra Pradesh, India Bachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027"
+        ],
+        "experience": [
+          "Salesforce Virtual InternRemote, India SmartBridgeMay 2025 – Jul 2025"
+        ],
+        "name": "Tejasree Kukkadapu",
+        "email": "tejasreekukkadapu@srmap.edu.in",
+        "phone": "+91 9701569596",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 15,
+          "matchPercentage": 15,
+          "matchedSkills": [],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Strong web dev fit"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-15T17:42:51.729Z",
+      "updatedAt": "2026-04-15T19:01:26.069Z"
+    },
+    {
+      "id": "2f3cb701-d1b5-4900-9af1-4f21c241b433",
+      "name": "Client Test2",
+      "email": "c1776276990042@test.com",
+      "password": "$2a$10$pZcc44XoSXUyUtBjABFoxuXfU0f36g1nwKx15DPSw67KeGVJttNZK",
+      "role": "client",
+      "skills": [],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "",
+      "resumeOriginalName": "",
+      "resumeData": {
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "experience": [],
+        "name": "",
+        "email": "",
+        "phone": "",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [],
+      "certificates": [],
+      "createdAt": "2026-04-15T18:16:30.118Z"
+    },
+    {
+      "id": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "name": "Tejasree Kukkadapu",
+      "email": "jyothi_thulabandula@gmail.com",
+      "password": "$2a$10$eYDtIZkjGpI.pWp1KBdg7eC6S0tuU5BNQ7nqCqriD827p9XpksMu6",
+      "role": "freelancer",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "PHP",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Apex",
+        "LWC",
+        "Visualforce",
+        "Data Structures"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 80000,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776277702602-T_resume-(7).pdf",
+      "resumeOriginalName": "T_resume (7).pdf",
+      "resumeData": {
+        "rawText": "Tejasree Kukkadapu\n +91 9701569596 | tejasreekukkadapu@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nComputer Science student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in Java,\nPython, and SQL. Experienced in developing AI-based and web applications, and eager to apply skills in real-world\nsoftware development.\nExperience\nSalesforce Virtual InternRemote, India\nSmartBridgeMay 2025 – Jul 2025\n\n• Designed and configured custom objects, automation flows, validation rules, and dashboards to enhance workflow efficiency\nand data visibility within Salesforce.\n\n• Implemented Salesforce security model, including profiles, permission sets, and role hierarchy across user access and data\nintegrity across the system.\n\n• Developed mini end-to-end CRM application using Lightning App Builder and automation tools to simulate real business\nprocesses.\nProjects\nAutomated Resume Screening System | Python, NLP, GenAI, Flask\n\n• Built a Generative AI–powered system to analyze and screen unstructured resume text using NLP-based semantic feature\nextraction.\n\n• Integrated the model into a Flask web application and evaluated performance using accuracy, precision, recall, and F1-score.\nCrop Production Prediction System Using ML | Python, Machine Learning\n\n• Developed a Decision Tree regression model to predict crop production for selected districts of Andhra Pradesh, including\ndata cleaning, feature encoding, and model tuning.\n\n• Evaluated model performance using R2, MAE, RMSE, MAPE, and SMAPE metrics while minimizing overfitting through\nparameter optimization.\nPlagiarism Checker & Document Analyzer | Python\n\n• Designed a Python-based tool to detect plagiarism by comparing content similarity across multiple documents.\n\n• Added document analytics features including word count, keyword density, and structural content analysis.\nInterior Design Website | HTML, CSS, PHP, SQL\n\n• Developed a responsive website featuring a design gallery, contact forms, and client feedback modules.\n\n• Implemented backend functionality using PHP and SQL for data handling and user interaction management.\nRestaurant Management System | DBMS, SQL, ER Modeling\n\n• Developed a DBMS-based system to automate reservations, order processing, and payment management.\n\n• Designed ER diagrams, normalized the database to Third Normal Form (3NF), and implemented optimized SQL queries.\nHandsmen Thread | Salesforce, Flows, Apex, Visualforce, LWC\n\n• Developed and customized CRM solutions using Salesforce tools including Apex, Lightning WebComponents(LWC),and\nFlows.\n\n• Automated business processes such as lead management and data workflows, improving efficiency and reducing manual effort.\nEducation\nSRM University, AmaravatiAndhra Pradesh, India\nBachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027\nSkills\nTechnical SkillsSoft Skills\nLanguages: C++, Python, Java\nWeb: HTML, CSS, JavaScript, PHP\nDatabases: SQL,DBMS\nTechnologies: SQL, VS Code, GitHub\nConcepts: Data Structures & Algorithms, AIML\nCommunication\nTeamwork\nProblem Solving\nAdaptability\nTime Management\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential\nDeloitte Cyber Security Virtual InternshipView Credential\nDeloitte Data Analytics Virtual InternshipView Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "PHP",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Apex",
+          "LWC",
+          "Visualforce",
+          "Data Structures"
+        ],
+        "projects": [
+          "Automated Resume Screening System",
+          "Crop Production Prediction System Using ML",
+          "Plagiarism Checker & Document Analyzer",
+          "Interior Design Website",
+          "Restaurant Management System",
+          "Handsmen Thread"
+        ],
+        "education": [
+          "SRM University, AmaravatiAndhra Pradesh, India Bachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027"
+        ],
+        "experience": [
+          "Salesforce Virtual InternRemote, India SmartBridgeMay 2025 – Jul 2025"
+        ],
+        "name": "Tejasree Kukkadapu",
+        "email": "tejasreekukkadapu@srmap.edu.in",
+        "phone": "+91 9701569596",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 15,
+          "matchPercentage": 15,
+          "matchedSkills": [],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Strong web dev fit"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-15T18:28:26.926Z",
+      "updatedAt": "2026-04-15T19:04:38.308Z"
+    },
+    {
+      "id": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "name": "Tejasree Kukkadapu",
+      "email": "tejasreekukkadapu9@gmail.com",
+      "password": "$2a$10$tJ4zPipJ7SDfgTPjBXD5sO896LC/PvatPtYhbXdvk1Wi1ePfH3Ng.",
+      "role": "freelancer",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "PHP",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Apex",
+        "LWC",
+        "Visualforce",
+        "Data Structures"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 0,
+      "rating": 0,
+      "earnings": 120000,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776318671380-T_resume-(7).pdf",
+      "resumeOriginalName": "T_resume (7).pdf",
+      "resumeData": {
+        "rawText": "Tejasree Kukkadapu\n +91 9701569596 | tejasreekukkadapu@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nComputer Science student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in Java,\nPython, and SQL. Experienced in developing AI-based and web applications, and eager to apply skills in real-world\nsoftware development.\nExperience\nSalesforce Virtual InternRemote, India\nSmartBridgeMay 2025 – Jul 2025\n\n• Designed and configured custom objects, automation flows, validation rules, and dashboards to enhance workflow efficiency\nand data visibility within Salesforce.\n\n• Implemented Salesforce security model, including profiles, permission sets, and role hierarchy across user access and data\nintegrity across the system.\n\n• Developed mini end-to-end CRM application using Lightning App Builder and automation tools to simulate real business\nprocesses.\nProjects\nAutomated Resume Screening System | Python, NLP, GenAI, Flask\n\n• Built a Generative AI–powered system to analyze and screen unstructured resume text using NLP-based semantic feature\nextraction.\n\n• Integrated the model into a Flask web application and evaluated performance using accuracy, precision, recall, and F1-score.\nCrop Production Prediction System Using ML | Python, Machine Learning\n\n• Developed a Decision Tree regression model to predict crop production for selected districts of Andhra Pradesh, including\ndata cleaning, feature encoding, and model tuning.\n\n• Evaluated model performance using R2, MAE, RMSE, MAPE, and SMAPE metrics while minimizing overfitting through\nparameter optimization.\nPlagiarism Checker & Document Analyzer | Python\n\n• Designed a Python-based tool to detect plagiarism by comparing content similarity across multiple documents.\n\n• Added document analytics features including word count, keyword density, and structural content analysis.\nInterior Design Website | HTML, CSS, PHP, SQL\n\n• Developed a responsive website featuring a design gallery, contact forms, and client feedback modules.\n\n• Implemented backend functionality using PHP and SQL for data handling and user interaction management.\nRestaurant Management System | DBMS, SQL, ER Modeling\n\n• Developed a DBMS-based system to automate reservations, order processing, and payment management.\n\n• Designed ER diagrams, normalized the database to Third Normal Form (3NF), and implemented optimized SQL queries.\nHandsmen Thread | Salesforce, Flows, Apex, Visualforce, LWC\n\n• Developed and customized CRM solutions using Salesforce tools including Apex, Lightning WebComponents(LWC),and\nFlows.\n\n• Automated business processes such as lead management and data workflows, improving efficiency and reducing manual effort.\nEducation\nSRM University, AmaravatiAndhra Pradesh, India\nBachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027\nSkills\nTechnical SkillsSoft Skills\nLanguages: C++, Python, Java\nWeb: HTML, CSS, JavaScript, PHP\nDatabases: SQL,DBMS\nTechnologies: SQL, VS Code, GitHub\nConcepts: Data Structures & Algorithms, AIML\nCommunication\nTeamwork\nProblem Solving\nAdaptability\nTime Management\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential\nDeloitte Cyber Security Virtual InternshipView Credential\nDeloitte Data Analytics Virtual InternshipView Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "PHP",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Apex",
+          "LWC",
+          "Visualforce",
+          "Data Structures"
+        ],
+        "projects": [
+          "Automated Resume Screening System",
+          "Crop Production Prediction System Using ML",
+          "Plagiarism Checker & Document Analyzer",
+          "Interior Design Website",
+          "Restaurant Management System",
+          "Handsmen Thread"
+        ],
+        "education": [
+          "SRM University, AmaravatiAndhra Pradesh, India Bachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027"
+        ],
+        "experience": [
+          "Salesforce Virtual InternRemote, India SmartBridgeMay 2025 – Jul 2025"
+        ],
+        "name": "Tejasree Kukkadapu",
+        "email": "tejasreekukkadapu@srmap.edu.in",
+        "phone": "+91 9701569596",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 15,
+          "matchPercentage": 15,
+          "matchedSkills": [],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Strong web dev fit"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-16T05:51:19.872Z",
+      "updatedAt": "2026-04-16T06:25:29.825Z"
+    },
+    {
+      "id": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "name": "jyothi",
+      "email": "jyothi_thulabandula@srmap.edu.in",
+      "password": "$2a$10$1WuyMA4siBe1yNpnqSU3guQyzOrYCidffrItsDOQn6QCBBCnkFtry",
+      "role": "client",
+      "skills": [
+        "React",
+        "Node.js"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 4,
+      "rating": 0,
+      "earnings": 0,
+      "portfolio": [],
+      "resumeUrl": "",
+      "resumeOriginalName": "",
+      "resumeData": {
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "experience": [],
+        "name": "",
+        "email": "",
+        "phone": "",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 27,
+          "matchPercentage": 27,
+          "matchedSkills": [
+            "React"
+          ],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "React",
+            "Node.js"
+          ],
+          "recommendationReason": "Matched on React"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-16T05:53:04.591Z",
+      "updatedAt": "2026-04-16T17:37:12.197Z"
+    },
+    {
+      "id": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "name": "Tejasree Kukkadapu",
+      "email": "lohirompicharla@gmail.com",
+      "password": "$2a$10$VXIi5xKs7EII/H7o05JJIedT2vJm7Q5PRSeBUEZn1FeFCF5LIfrVa",
+      "role": "freelancer",
+      "skills": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Communication",
+        "Python",
+        "PHP",
+        "GitHub",
+        "SQL",
+        "DBMS",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "NLP",
+        "Flask",
+        "Salesforce",
+        "Apex",
+        "LWC",
+        "Visualforce",
+        "Data Structures"
+      ],
+      "experienceLevel": "Beginner",
+      "completedProjects": 4,
+      "rating": 0,
+      "earnings": 280000,
+      "portfolio": [],
+      "resumeUrl": "/api/uploads/resumes/1776332333139-T_resume-(7).pdf",
+      "resumeOriginalName": "T_resume (7).pdf",
+      "resumeData": {
+        "rawText": "Tejasree Kukkadapu\n +91 9701569596 | tejasreekukkadapu@srmap.edu.in | GitHub | LinkedIn\nProfile Summary\nComputer Science student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in Java,\nPython, and SQL. Experienced in developing AI-based and web applications, and eager to apply skills in real-world\nsoftware development.\nExperience\nSalesforce Virtual InternRemote, India\nSmartBridgeMay 2025 – Jul 2025\n\n• Designed and configured custom objects, automation flows, validation rules, and dashboards to enhance workflow efficiency\nand data visibility within Salesforce.\n\n• Implemented Salesforce security model, including profiles, permission sets, and role hierarchy across user access and data\nintegrity across the system.\n\n• Developed mini end-to-end CRM application using Lightning App Builder and automation tools to simulate real business\nprocesses.\nProjects\nAutomated Resume Screening System | Python, NLP, GenAI, Flask\n\n• Built a Generative AI–powered system to analyze and screen unstructured resume text using NLP-based semantic feature\nextraction.\n\n• Integrated the model into a Flask web application and evaluated performance using accuracy, precision, recall, and F1-score.\nCrop Production Prediction System Using ML | Python, Machine Learning\n\n• Developed a Decision Tree regression model to predict crop production for selected districts of Andhra Pradesh, including\ndata cleaning, feature encoding, and model tuning.\n\n• Evaluated model performance using R2, MAE, RMSE, MAPE, and SMAPE metrics while minimizing overfitting through\nparameter optimization.\nPlagiarism Checker & Document Analyzer | Python\n\n• Designed a Python-based tool to detect plagiarism by comparing content similarity across multiple documents.\n\n• Added document analytics features including word count, keyword density, and structural content analysis.\nInterior Design Website | HTML, CSS, PHP, SQL\n\n• Developed a responsive website featuring a design gallery, contact forms, and client feedback modules.\n\n• Implemented backend functionality using PHP and SQL for data handling and user interaction management.\nRestaurant Management System | DBMS, SQL, ER Modeling\n\n• Developed a DBMS-based system to automate reservations, order processing, and payment management.\n\n• Designed ER diagrams, normalized the database to Third Normal Form (3NF), and implemented optimized SQL queries.\nHandsmen Thread | Salesforce, Flows, Apex, Visualforce, LWC\n\n• Developed and customized CRM solutions using Salesforce tools including Apex, Lightning WebComponents(LWC),and\nFlows.\n\n• Automated business processes such as lead management and data workflows, improving efficiency and reducing manual effort.\nEducation\nSRM University, AmaravatiAndhra Pradesh, India\nBachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027\nSkills\nTechnical SkillsSoft Skills\nLanguages: C++, Python, Java\nWeb: HTML, CSS, JavaScript, PHP\nDatabases: SQL,DBMS\nTechnologies: SQL, VS Code, GitHub\nConcepts: Data Structures & Algorithms, AIML\nCommunication\nTeamwork\nProblem Solving\nAdaptability\nTime Management\nCertifications\nOracle Certified Professional: Java SE 17 Developer - 2026View Credential\nDeloitte Cyber Security Virtual InternshipView Credential\nDeloitte Data Analytics Virtual InternshipView Credential",
+        "skills": [
+          "C++",
+          "Java",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Communication",
+          "Python",
+          "PHP",
+          "GitHub",
+          "SQL",
+          "DBMS",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "NLP",
+          "Flask",
+          "Salesforce",
+          "Apex",
+          "LWC",
+          "Visualforce",
+          "Data Structures"
+        ],
+        "projects": [
+          "Automated Resume Screening System",
+          "Crop Production Prediction System Using ML",
+          "Plagiarism Checker & Document Analyzer",
+          "Interior Design Website",
+          "Restaurant Management System",
+          "Handsmen Thread"
+        ],
+        "education": [
+          "SRM University, AmaravatiAndhra Pradesh, India Bachelor of Technology in Computer Science and Engineering – GPA: 8.27/102023- 2027"
+        ],
+        "experience": [
+          "Salesforce Virtual InternRemote, India SmartBridgeMay 2025 – Jul 2025"
+        ],
+        "name": "Tejasree Kukkadapu",
+        "email": "tejasreekukkadapu@srmap.edu.in",
+        "phone": "+91 9701569596",
+        "experienceLevel": "Beginner"
+      },
+      "recommendedProjects": [
+        {
+          "id": "b2b84c9c-2fa1-4204-8806-287560824295",
+          "_id": "b2b84c9c-2fa1-4204-8806-287560824295",
+          "jobId": "b2b84c9c-2fa1-4204-8806-287560824295",
+          "title": "AI-Powered Chatbot for Customer Support",
+          "category": "Web Dev",
+          "description": "This project is a web-based chatbot that can handle customer queries automatically. It uses Natural Language Processing with Python and libraries like NLTK/Transformers, while the backend built with Node.js and Express manages API requests and stores conversations in MongoDB. The frontend developed using React.js provides a chat interface similar to real-time messaging apps. It can answer FAQs, track user issues, and escalate complex queries to human support.",
+          "requiredSkills": [
+            "React",
+            "JavaScript",
+            "Frontend",
+            "Node.js",
+            "Express",
+            "REST API"
+          ],
+          "skills": [
+            "React",
+            "JavaScript",
+            "Frontend",
+            "Node.js",
+            "Express",
+            "REST API"
+          ],
+          "status": "Open",
+          "matchScore": 32,
+          "matchPercentage": 32,
+          "matchedSkills": [
+            "JavaScript"
+          ],
+          "missingSkills": [
+            "React",
+            "Frontend",
+            "Node.js",
+            "Express",
+            "REST API"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Matched on JavaScript"
+        },
+        {
+          "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "_id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+          "title": "AI-Powered Student Performance Dashboard",
+          "category": "Web Dev",
+          "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+          "requiredSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "skills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "status": "Open",
+          "matchScore": 15,
+          "matchPercentage": 15,
+          "matchedSkills": [],
+          "missingSkills": [
+            "Figma",
+            "UI Design",
+            "Branding",
+            "Data Visualization",
+            "React",
+            "Tailwind CSS"
+          ],
+          "categoryMatches": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "recommendationReason": "Strong web dev fit"
+        }
+      ],
+      "certificates": [],
+      "createdAt": "2026-04-16T09:38:55.711Z",
+      "updatedAt": "2026-04-16T18:16:47.269Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Build a responsive SaaS analytics dashboard",
+      "description": "Need a modern React dashboard with charts, auth flow, and API integration.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "API Integration"
+      ],
+      "budgetRange": "Rs 80,000 - Rs 120,000",
+      "deadline": "2026-04-28",
+      "experienceLevel": "Expert",
+      "fileName": "dashboard-spec.pdf",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-1",
+      "status": "In Progress",
+      "createdAt": "2026-04-01T10:00:00.000Z"
+    },
+    {
+      "id": "project-2",
+      "title": "Redesign mobile onboarding screens",
+      "description": "Looking for a designer to craft polished onboarding screens for a fintech app.",
+      "category": "Design",
+      "requiredSkills": [
+        "Figma",
+        "UI Design",
+        "Branding"
+      ],
+      "budgetRange": "Rs 20,000 - Rs 35,000",
+      "deadline": "2026-04-20",
+      "experienceLevel": "Intermediate",
+      "fileName": "",
+      "clientId": "client-1",
+      "status": "Paid",
+      "createdAt": "2026-04-03T11:30:00.000Z",
+      "freelancerId": "freelancer-3",
+      "updatedAt": "2026-04-14T08:02:25.579Z",
+      "paymentAmount": 25000,
+      "paymentStatus": "paid",
+      "paidAt": "2026-04-14T08:02:25.575Z",
+      "completedAt": "2026-04-14T08:02:25.575Z"
+    },
+    {
+      "id": "project-3",
+      "title": "Create marketing microsite",
+      "description": "Beginner-friendly HTML, CSS, JavaScript microsite for campaign launch.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "budgetRange": "Rs 15,000 - Rs 25,000",
+      "deadline": "2026-04-18",
+      "experienceLevel": "Beginner",
+      "fileName": "",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "status": "Completed",
+      "createdAt": "2026-03-18T11:30:00.000Z"
+    },
+    {
+      "id": "42abbd4a-be60-4370-a61f-abb492ca2b24",
+      "title": "Test Proj",
+      "description": "Desc",
+      "category": "Web",
+      "requiredSkills": [],
+      "budgetRange": "10-20",
+      "paymentAmount": 15,
+      "paymentStatus": "unpaid",
+      "deadline": "2026-05-01",
+      "experienceLevel": "Beginner",
+      "fileName": "",
+      "clientId": "1d9c942d-82ba-4838-b28f-f327efcb9433",
+      "status": "In Progress",
+      "createdAt": "2026-04-15T17:13:57.491Z",
+      "freelancerId": "093f68f8-6bb6-456f-a65c-ca4aecad920c",
+      "updatedAt": "2026-04-15T17:13:57.503Z"
+    },
+    {
+      "id": "999f08fa-19ba-4f65-972e-2720c27ad3e9",
+      "title": "T",
+      "description": "D",
+      "category": "Web",
+      "requiredSkills": [],
+      "budgetRange": "10-20",
+      "paymentAmount": 15,
+      "paymentStatus": "unpaid",
+      "deadline": "2026-05-01",
+      "experienceLevel": "Beginner",
+      "fileName": "abc.pdf",
+      "clientId": "2f3cb701-d1b5-4900-9af1-4f21c241b433",
+      "status": "Open",
+      "createdAt": "2026-04-15T18:16:30.129Z"
+    },
+    {
+      "id": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "title": "Freelancing ",
+      "description": "freelancing market platform  give me short descriptiom including skils\n\n\nA Freelancing Market Platform is an online system that connects clients who need work done with freelancers who have the skills to complete those tasks. Clients can post projects, review proposals, and hire suitable freelancers, while freelancers can create profiles, showcase their skills, and apply for jobs.\n\nThe platform typically supports features like project posting, bidding, real-time chat, secure payments, and reviews/ratings to build trust between users.\n\nSkills involved in building or using this platform include:\n\nFrontend Development: HTML, CSS, JavaScript, React\nBackend Development: Node.js, Express, Django\nDatabase Management: MongoDB, MySQL\nAuthentication & Security: JWT, OAuth\nPayment Integration: Razorpay, Stripe\nAI/ML (optional): Resume parsing, project recommendation systems\nSoft Skills (for freelancers): Communication, time management, problem-solving\n\nOverall, it acts as a bridge between talent and opportunity, making remote work and hiring efficient and scalable",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "paid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776277536409-T_resume-(7).pdf",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "status": "Paid",
+      "createdAt": "2026-04-15T18:25:36.433Z",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "updatedAt": "2026-04-15T19:00:28.798Z",
+      "completedAt": "2026-04-15T18:59:55.923Z",
+      "paidAt": "2026-04-15T19:00:28.771Z"
+    },
+    {
+      "id": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+      "title": "AI-Powered Student Performance Dashboard",
+      "description": "This project focuses on designing and developing an intelligent dashboard that helps students and educators track academic performance in real time. The system collects data from quizzes, assignments, and attendance, and presents it through interactive charts and insights.\n\nThe platform uses AI to analyze student progress, identify weak areas, and recommend personalized study plans. It also provides visual reports, performance comparisons, and predictive analytics to improve learning outcomes.\n\nThe dashboard is built with a responsive user interface and secure backend, ensuring smooth data handling and accessibility across devices. This project aims to enhance decision-making in education through data-driven insights.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "Figma",
+        "UI Design",
+        "Branding",
+        "Data Visualization",
+        "React",
+        "Tailwind CSS"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "unpaid",
+      "deadline": "2026-05-09",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776278479767-T_resume-(7).pdf",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "status": "Open",
+      "createdAt": "2026-04-15T18:41:19.800Z"
+    },
+    {
+      "id": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "title": "Sentiment analyzer",
+      "description": "giving feedback to products ",
+      "category": "App Dev",
+      "requiredSkills": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "budgetRange": "₹60,000 - ₹180,000",
+      "paymentAmount": 120000,
+      "paymentStatus": "paid",
+      "deadline": "2026-05-08",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776319291948-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Paid",
+      "createdAt": "2026-04-16T06:01:31.977Z",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "updatedAt": "2026-04-16T06:21:28.634Z",
+      "completedAt": "2026-04-16T06:20:51.490Z",
+      "paidAt": "2026-04-16T06:21:28.622Z"
+    },
+    {
+      "id": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "title": "Skill-Based Freelancing Platform with Learning & Certification System",
+      "description": "This project is a full-stack web application that connects freelancers and clients, but with a unique feature — an integrated learning and certification system. Users can improve their skills through courses and quizzes, earn certificates, and unlock project opportunities based on their verified skills.\n\nFreelancers can:\n\nCreate profiles and list skills\nTake quizzes and earn certifications\nApply for projects based on their certified skills\n\nClients can:\n\nPost projects\nView freelancer profiles and certifications\nHire skilled freelancers\n\nThe platform also includes:\n\nReal-time chat between client and freelancer\nSecure payment integration (like Razorpay)\nRecommendation system for projects based on skill",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "paid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776347491200-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Paid",
+      "createdAt": "2026-04-16T13:51:31.239Z",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "updatedAt": "2026-04-16T14:01:15.866Z",
+      "completedAt": "2026-04-16T14:00:37.846Z",
+      "paidAt": "2026-04-16T14:01:15.843Z"
+    },
+    {
+      "id": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "title": "AI-Based Resume Analyzer & Job Matcher",
+      "description": "This project is a smart web application that helps users improve their resumes and find suitable job opportunities. Users can upload their resumes, which are analyzed using Natural Language Processing (NLP) techniques built with Python and libraries like spaCy, while the backend powered by Node.js and Express processes the data and stores it in MongoDB. The system evaluates skills, keywords, and formatting, then suggests improvements and matches users with relevant job roles. The frontend built using React.js provides an interactive dashboard, while integration with APIs allows fetching real-time job listings and recommendations.",
+      "category": "App Dev",
+      "requiredSkills": [
+        "React",
+        "JavaScript",
+        "Frontend",
+        "Node.js",
+        "Express",
+        "REST API",
+        "Data Visualization",
+        "Tailwind CSS"
+      ],
+      "budgetRange": "₹60,000 - ₹180,000",
+      "paymentAmount": 120000,
+      "paymentStatus": "paid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776357726085-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Paid",
+      "createdAt": "2026-04-16T16:42:06.120Z",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "updatedAt": "2026-04-16T16:47:17.956Z",
+      "completedAt": "2026-04-16T16:46:44.844Z",
+      "paidAt": "2026-04-16T16:47:17.947Z"
+    },
+    {
+      "id": "afa0e0a4-7e7e-445e-af56-f8e45e896b59",
+      "title": "AI-Based Resume Analyzer & Job Matcher",
+      "description": "This project is a smart web application that helps users improve their resumes and find suitable job opportunities. Users can upload their resumes, which are analyzed using Natural Language Processing (NLP) techniques built with Python and libraries like spaCy, while the backend powered by Node.js and Express processes the data and stores it in MongoDB. The system evaluates skills, keywords, and formatting, then suggests improvements and matches users with relevant job roles. The frontend built using React.js provides an interactive dashboard, while integration with APIs allows fetching real-time job listings and recommendations.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "JavaScript",
+        "Frontend",
+        "Node.js",
+        "Express",
+        "REST API",
+        "Data Visualization",
+        "Tailwind CSS"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "paid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776358713743-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Paid",
+      "createdAt": "2026-04-16T16:58:33.768Z",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "updatedAt": "2026-04-16T17:05:13.396Z",
+      "completedAt": "2026-04-16T17:04:05.254Z",
+      "paidAt": "2026-04-16T17:05:13.384Z"
+    },
+    {
+      "id": "f3d24951-cdfe-46e6-ba8f-f7aa541dd600",
+      "title": "Smart Attendance System using Face Recognition",
+      "description": "This project is an intelligent attendance management system that automatically marks attendance using face recognition. A webcam captures student faces, and the system processes images using Python with OpenCV and face recognition libraries, while a Flask/Node.js backend handles requests and stores attendance records in a MySQL/MongoDB database. The frontend built with React.js displays attendance reports, analytics, and student details. It reduces manual work, prevents proxy attendance, and provides real-time tracking with downloadable reports.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "JavaScript",
+        "Frontend"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "unpaid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776360460024-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Completed",
+      "createdAt": "2026-04-16T17:27:40.060Z",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "updatedAt": "2026-04-16T17:34:12.123Z",
+      "completedAt": "2026-04-16T17:34:12.120Z"
+    },
+    {
+      "id": "b2b84c9c-2fa1-4204-8806-287560824295",
+      "title": "AI-Powered Chatbot for Customer Support",
+      "description": "This project is a web-based chatbot that can handle customer queries automatically. It uses Natural Language Processing with Python and libraries like NLTK/Transformers, while the backend built with Node.js and Express manages API requests and stores conversations in MongoDB. The frontend developed using React.js provides a chat interface similar to real-time messaging apps. It can answer FAQs, track user issues, and escalate complex queries to human support.",
+      "category": "Web Dev",
+      "requiredSkills": [
+        "React",
+        "JavaScript",
+        "Frontend",
+        "Node.js",
+        "Express",
+        "REST API"
+      ],
+      "budgetRange": "₹40,000 - ₹120,000",
+      "paymentAmount": 80000,
+      "paymentStatus": "unpaid",
+      "deadline": "2026-05-05",
+      "experienceLevel": "Intermediate",
+      "fileName": "1776361264361-T_resume-(7).pdf",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "status": "Open",
+      "createdAt": "2026-04-16T17:41:04.389Z"
+    }
+  ],
+  "projectApplications": [
+    {
+      "id": "project-application-1",
+      "projectId": "project-2",
+      "freelancerId": "freelancer-2",
+      "coverLetter": "I can deliver premium mobile-first Figma screens within 6 days.",
+      "status": "rejected",
+      "updatedAt": "2026-04-14T08:02:25.488Z"
+    },
+    {
+      "id": "project-application-2",
+      "projectId": "project-2",
+      "freelancerId": "freelancer-1",
+      "coverLetter": "I have shipped several polished dashboards and conversion flows.",
+      "status": "rejected",
+      "updatedAt": "2026-04-14T08:02:25.489Z"
+    },
+    {
+      "id": "f4467bbd-fb32-4063-a303-3aef9a7fc159",
+      "userId": "freelancer-3",
+      "freelancerId": "freelancer-3",
+      "projectId": "project-2",
+      "jobId": "project-2",
+      "applicationType": "job",
+      "status": "accepted",
+      "createdAt": "2026-04-14T08:02:25.483Z",
+      "updatedAt": "2026-04-14T08:02:25.493Z"
+    },
+    {
+      "id": "ceeab6c4-4243-4837-8317-1f7991c09867",
+      "userId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "jobId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "Accepted",
+      "createdAt": "2026-04-15T18:29:18.322Z",
+      "updatedAt": "2026-04-15T18:31:16.366Z"
+    },
+    {
+      "id": "7144a6e4-6ac0-4b02-9306-c13ccefa6ced",
+      "userId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "projectId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+      "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "applied",
+      "createdAt": "2026-04-16T05:52:19.946Z"
+    },
+    {
+      "id": "ef334db1-b7e8-4be7-b266-d11adb5e808b",
+      "userId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "projectId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "jobId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "applicationType": "job",
+      "coverLetter": "I would love to contribute to this project.",
+      "status": "Accepted",
+      "createdAt": "2026-04-16T06:13:12.754Z",
+      "updatedAt": "2026-04-16T06:14:28.929Z"
+    },
+    {
+      "id": "4c5f86bc-bbc0-4bfe-990b-058b98027d0a",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "999f08fa-19ba-4f65-972e-2720c27ad3e9",
+      "jobId": "999f08fa-19ba-4f65-972e-2720c27ad3e9",
+      "applicationType": "job",
+      "coverLetter": "I would love to contribute to this project.",
+      "status": "applied",
+      "createdAt": "2026-04-16T13:48:00.186Z"
+    },
+    {
+      "id": "52c75c0b-1b13-40e5-8121-cd7854b9988a",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+      "jobId": "59aebe5b-3ebe-4794-8e1d-5049f55b2383",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "applied",
+      "createdAt": "2026-04-16T13:48:34.691Z"
+    },
+    {
+      "id": "fa172002-860e-403e-95dc-53639a1b007d",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "jobId": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "Accepted",
+      "createdAt": "2026-04-16T13:55:18.959Z",
+      "updatedAt": "2026-04-16T13:57:04.649Z"
+    },
+    {
+      "id": "2d39e240-9a5a-4bc8-92ef-7dbddbea2c32",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "jobId": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "Accepted",
+      "createdAt": "2026-04-16T16:43:13.994Z",
+      "updatedAt": "2026-04-16T16:45:40.748Z"
+    },
+    {
+      "id": "45925e49-71d8-41b6-a511-397d5727d0f4",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "afa0e0a4-7e7e-445e-af56-f8e45e896b59",
+      "jobId": "afa0e0a4-7e7e-445e-af56-f8e45e896b59",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "Accepted",
+      "createdAt": "2026-04-16T17:01:30.413Z",
+      "updatedAt": "2026-04-16T17:02:35.847Z"
+    },
+    {
+      "id": "1443c8b2-845d-49ee-9b55-5698d87f99ac",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "f3d24951-cdfe-46e6-ba8f-f7aa541dd600",
+      "jobId": "f3d24951-cdfe-46e6-ba8f-f7aa541dd600",
+      "applicationType": "job",
+      "coverLetter": "Applying from recommended projects",
+      "status": "Accepted",
+      "createdAt": "2026-04-16T17:32:14.740Z",
+      "updatedAt": "2026-04-16T17:33:33.979Z"
+    },
+    {
+      "id": "2c1f07b7-f78f-4723-bb2a-97937a470eb9",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "projectId": "b2b84c9c-2fa1-4204-8806-287560824295",
+      "jobId": "b2b84c9c-2fa1-4204-8806-287560824295",
+      "applicationType": "job",
+      "coverLetter": "I would love to contribute to this project.",
+      "status": "applied",
+      "createdAt": "2026-04-16T17:59:48.877Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat-1",
+      "projectId": "project-1",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-1",
+      "participantIds": [
+        "client-1",
+        "freelancer-1"
+      ],
+      "lastMessageAt": "2026-04-08T11:00:00.000Z",
+      "createdAt": "2026-04-08T10:30:00.000Z"
+    },
+    {
+      "id": "chat-2",
+      "projectId": "project-3",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "participantIds": [
+        "client-1",
+        "freelancer-3"
+      ],
+      "lastMessageAt": "2026-03-20T09:00:00.000Z",
+      "createdAt": "2026-03-20T09:00:00.000Z"
+    },
+    {
+      "id": "a05dd7c2-fce2-430a-8c7c-45ddfa29373b",
+      "projectId": "project-2",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "participantIds": [
+        "client-1",
+        "freelancer-3"
+      ],
+      "lastMessageAt": "2026-04-14T08:02:25.539Z",
+      "createdAt": "2026-04-14T08:02:25.500Z",
+      "updatedAt": "2026-04-14T08:02:25.543Z"
+    },
+    {
+      "id": "c2ca25d9-0b1e-42ba-a142-67290d69459e",
+      "projectId": "42abbd4a-be60-4370-a61f-abb492ca2b24",
+      "clientId": "1d9c942d-82ba-4838-b28f-f327efcb9433",
+      "freelancerId": "093f68f8-6bb6-456f-a65c-ca4aecad920c",
+      "participantIds": [
+        "1d9c942d-82ba-4838-b28f-f327efcb9433",
+        "093f68f8-6bb6-456f-a65c-ca4aecad920c"
+      ],
+      "lastMessageAt": "2026-04-15T17:13:57.535Z",
+      "createdAt": "2026-04-15T17:13:57.508Z",
+      "updatedAt": "2026-04-15T17:13:57.538Z"
+    },
+    {
+      "id": "dac44330-ee1d-48f0-b66c-22a75ef18b56",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "participantIds": [
+        "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+        "675bb179-c6e3-48fc-a95c-4acfd4ae06bb"
+      ],
+      "lastMessageAt": "2026-04-15T18:44:00.510Z",
+      "createdAt": "2026-04-15T18:31:16.372Z",
+      "updatedAt": "2026-04-15T18:44:00.522Z"
+    },
+    {
+      "id": "0dfb616f-7e80-4b94-949f-38df45329ebd",
+      "projectId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "participantIds": [
+        "a3951212-1f00-4f51-adec-e6389306dbb5",
+        "ef779c55-936a-4480-87bf-175a692d3d2a"
+      ],
+      "lastMessageAt": "2026-04-16T06:18:55.585Z",
+      "createdAt": "2026-04-16T06:14:28.941Z",
+      "updatedAt": "2026-04-16T06:18:55.600Z"
+    },
+    {
+      "id": "6f1a89cc-6120-4246-a390-307eaa29525e",
+      "projectId": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "participantIds": [
+        "a3951212-1f00-4f51-adec-e6389306dbb5",
+        "71566a1b-596e-4e5d-98f0-57102b32f490"
+      ],
+      "lastMessageAt": "2026-04-16T13:57:42.606Z",
+      "createdAt": "2026-04-16T13:57:04.660Z",
+      "updatedAt": "2026-04-16T13:57:42.622Z"
+    },
+    {
+      "id": "a64f21b9-b60b-48b5-b6c8-18cbab52cb7b",
+      "projectId": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "participantIds": [
+        "a3951212-1f00-4f51-adec-e6389306dbb5",
+        "71566a1b-596e-4e5d-98f0-57102b32f490"
+      ],
+      "lastMessageAt": "2026-04-16T16:46:12.553Z",
+      "createdAt": "2026-04-16T16:45:40.752Z",
+      "updatedAt": "2026-04-16T16:46:12.570Z"
+    },
+    {
+      "id": "4c5fe293-b092-4a7b-9450-75d2fedf5fbd",
+      "projectId": "afa0e0a4-7e7e-445e-af56-f8e45e896b59",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "participantIds": [
+        "a3951212-1f00-4f51-adec-e6389306dbb5",
+        "71566a1b-596e-4e5d-98f0-57102b32f490"
+      ],
+      "lastMessageAt": "2026-04-16T17:02:35.850Z",
+      "createdAt": "2026-04-16T17:02:35.850Z"
+    },
+    {
+      "id": "5abaa6be-3dca-49ad-b674-b5c9ba80170a",
+      "projectId": "f3d24951-cdfe-46e6-ba8f-f7aa541dd600",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "participantIds": [
+        "a3951212-1f00-4f51-adec-e6389306dbb5",
+        "71566a1b-596e-4e5d-98f0-57102b32f490"
+      ],
+      "lastMessageAt": "2026-04-16T17:33:33.987Z",
+      "createdAt": "2026-04-16T17:33:33.987Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "4dad44d0-c761-41b3-9414-da3fca2009f5",
+      "projectId": "project-2",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "amount": 25000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776153745563",
+      "receipt": "receipt_project-2_1776153745563",
+      "providerPaymentId": "4dad44d0-c761-41b3-9414-da3fca2009f5",
+      "providerSignature": "",
+      "paidAt": "2026-04-14T08:02:25.575Z",
+      "updatedAt": "2026-04-14T08:02:25.575Z"
+    },
+    {
+      "id": "46326b24-2364-48bc-a94e-95ea5e4c2ff7",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "amount": 80000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776279628745",
+      "receipt": "receipt_783fa1ed-76c6-4989-b637-cd52e6876cb3_1776279628745",
+      "providerPaymentId": "46326b24-2364-48bc-a94e-95ea5e4c2ff7",
+      "providerSignature": "",
+      "paidAt": "2026-04-15T19:00:28.771Z",
+      "updatedAt": "2026-04-15T19:00:28.778Z"
+    },
+    {
+      "id": "1785cb02-1df8-4573-b77d-77f445537160",
+      "projectId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "amount": 120000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776320488592",
+      "receipt": "receipt_7397bc77-fe0b-4390-b90a-8f50fa4d13df_1776320488592",
+      "providerPaymentId": "1785cb02-1df8-4573-b77d-77f445537160",
+      "providerSignature": "",
+      "paidAt": "2026-04-16T06:21:28.622Z",
+      "updatedAt": "2026-04-16T06:21:28.625Z"
+    },
+    {
+      "id": "6f994519-0c22-45d6-a9fc-b1fa0a98e4c3",
+      "projectId": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "amount": 80000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776348075804",
+      "receipt": "receipt_73e4dd1a-7b46-4ceb-8ff1-0ecf47022897_1776348075804",
+      "providerPaymentId": "6f994519-0c22-45d6-a9fc-b1fa0a98e4c3",
+      "providerSignature": "",
+      "paidAt": "2026-04-16T14:01:15.843Z",
+      "updatedAt": "2026-04-16T14:01:15.846Z"
+    },
+    {
+      "id": "31e48e7a-b313-46f2-89d6-bdc53e6d02d9",
+      "projectId": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "amount": 120000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776358037917",
+      "receipt": "receipt_6263cad4-2878-4964-8f56-87f15745fa72_1776358037917",
+      "providerPaymentId": "31e48e7a-b313-46f2-89d6-bdc53e6d02d9",
+      "providerSignature": "",
+      "paidAt": "2026-04-16T16:47:17.947Z",
+      "updatedAt": "2026-04-16T16:47:17.949Z"
+    },
+    {
+      "id": "f3197b7a-72e8-4a22-aeaa-a5027c82e66a",
+      "projectId": "afa0e0a4-7e7e-445e-af56-f8e45e896b59",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "amount": 80000,
+      "currency": "INR",
+      "status": "paid",
+      "provider": "demo",
+      "providerOrderId": "demo_order_1776359113355",
+      "receipt": "receipt_afa0e0a4-7e7e-445e-af56-f8e45e896b59_1776359113354",
+      "providerPaymentId": "f3197b7a-72e8-4a22-aeaa-a5027c82e66a",
+      "providerSignature": "",
+      "paidAt": "2026-04-16T17:05:13.384Z",
+      "updatedAt": "2026-04-16T17:05:13.386Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "message-1",
+      "chatId": "chat-1",
+      "projectId": "project-1",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-1",
+      "senderId": "freelancer-1",
+      "text": "Dashboard layout is ready. I will push the chart integration update by this evening.",
+      "createdAt": "2026-04-08T10:30:00.000Z"
+    },
+    {
+      "id": "message-2",
+      "chatId": "chat-1",
+      "projectId": "project-1",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-1",
+      "senderId": "client-1",
+      "text": "Perfect. Please keep the onboarding metrics card on the first fold.",
+      "createdAt": "2026-04-08T11:00:00.000Z"
+    },
+    {
+      "id": "message-3",
+      "chatId": "chat-2",
+      "projectId": "project-3",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "senderId": "freelancer-3",
+      "text": "The microsite is live and the responsive fixes are done.",
+      "createdAt": "2026-03-20T09:00:00.000Z"
+    },
+    {
+      "id": "f5d8411d-5c56-4e09-86b8-7be7115dfd3a",
+      "chatId": "a05dd7c2-fce2-430a-8c7c-45ddfa29373b",
+      "projectId": "project-2",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "senderId": "client-1",
+      "text": "Hello from client",
+      "createdAt": "2026-04-14T08:02:25.539Z"
+    },
+    {
+      "id": "0251e875-8b77-45bb-bf25-56f74c25f7c1",
+      "chatId": "c2ca25d9-0b1e-42ba-a142-67290d69459e",
+      "projectId": "42abbd4a-be60-4370-a61f-abb492ca2b24",
+      "clientId": "1d9c942d-82ba-4838-b28f-f327efcb9433",
+      "freelancerId": "093f68f8-6bb6-456f-a65c-ca4aecad920c",
+      "senderId": "1d9c942d-82ba-4838-b28f-f327efcb9433",
+      "text": "Hello!",
+      "createdAt": "2026-04-15T17:13:57.535Z"
+    },
+    {
+      "id": "899caf18-394b-4e5b-afe8-8abe45dc345f",
+      "chatId": "dac44330-ee1d-48f0-b66c-22a75ef18b56",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "senderId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "text": "hi teja ,excited to work with you",
+      "createdAt": "2026-04-15T18:32:00.547Z"
+    },
+    {
+      "id": "8b566964-c718-4c84-b898-a2ff2106d6ef",
+      "chatId": "dac44330-ee1d-48f0-b66c-22a75ef18b56",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "senderId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "text": "are you ready to work on this project",
+      "createdAt": "2026-04-15T18:39:37.545Z"
+    },
+    {
+      "id": "c7dfa0bd-87f1-481e-ab21-2a9aea15f4c7",
+      "chatId": "dac44330-ee1d-48f0-b66c-22a75ef18b56",
+      "projectId": "783fa1ed-76c6-4989-b637-cd52e6876cb3",
+      "clientId": "fa3fe001-6bd2-41cc-a7bb-e2796d2e69fa",
+      "freelancerId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "senderId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "text": "yes sir",
+      "createdAt": "2026-04-15T18:44:00.510Z"
+    },
+    {
+      "id": "fdaf715e-fb79-49b0-9f37-868bc9868954",
+      "chatId": "0dfb616f-7e80-4b94-949f-38df45329ebd",
+      "projectId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "senderId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "text": "hi tejasree",
+      "createdAt": "2026-04-16T06:15:06.905Z"
+    },
+    {
+      "id": "d8e31fbd-3024-4dfe-9257-d4afdb6afe7d",
+      "chatId": "0dfb616f-7e80-4b94-949f-38df45329ebd",
+      "projectId": "7397bc77-fe0b-4390-b90a-8f50fa4d13df",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "senderId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "text": "hi mam",
+      "createdAt": "2026-04-16T06:18:55.585Z"
+    },
+    {
+      "id": "1317f5b5-ca01-4758-be95-aecaa0932729",
+      "chatId": "6f1a89cc-6120-4246-a390-307eaa29525e",
+      "projectId": "73e4dd1a-7b46-4ceb-8ff1-0ecf47022897",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "senderId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "text": "hi tejasree",
+      "createdAt": "2026-04-16T13:57:42.606Z"
+    },
+    {
+      "id": "1b5c8649-c461-449b-9104-1d254dc4de21",
+      "chatId": "a64f21b9-b60b-48b5-b6c8-18cbab52cb7b",
+      "projectId": "6263cad4-2878-4964-8f56-87f15745fa72",
+      "clientId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "freelancerId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "senderId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "text": "hello",
+      "createdAt": "2026-04-16T16:46:12.553Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "internship-application-1",
+      "userId": "freelancer-1",
+      "internshipId": "internship-1",
+      "status": "Applied",
+      "createdAt": "2026-04-03T08:00:00.000Z"
+    },
+    {
+      "id": "31aca34e-3673-4d6c-a473-0b2228940fd0",
+      "userId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "internshipId": "internship-1",
+      "status": "Applied",
+      "createdAt": "2026-04-15T19:05:18.933Z"
+    },
+    {
+      "id": "a83037cc-73a6-4366-83f9-0f92328e16ae",
+      "userId": "ef779c55-936a-4480-87bf-175a692d3d2a",
+      "internshipId": "internship-1",
+      "status": "Applied",
+      "createdAt": "2026-04-16T06:19:30.925Z"
+    },
+    {
+      "id": "61af2820-a6d0-4add-bead-e1f1e54d49af",
+      "userId": "a3951212-1f00-4f51-adec-e6389306dbb5",
+      "internshipId": "internship-2",
+      "status": "Applied",
+      "createdAt": "2026-04-16T08:57:05.526Z"
+    },
+    {
+      "id": "945db38d-19dd-4abf-b392-652fe11cc2b5",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "internshipId": "internship-1",
+      "status": "Applied",
+      "createdAt": "2026-04-16T18:04:49.061Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "projectId": "project-3",
+      "clientId": "client-1",
+      "freelancerId": "freelancer-3",
+      "rating": 4,
+      "review": "Great communication and clean delivery for a first collaboration."
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "title": "HTML Fundamentals",
+      "level": "Beginner",
+      "duration": "3 hours",
+      "description": "Build a solid HTML foundation for profile pages, landing pages, and accessible content.",
+      "lessons": [
+        "HTML structure",
+        "Semantic tags",
+        "Forms and accessibility"
+      ],
+      "quiz": [
+        {
+          "question": "Which tag is semantic?",
+          "options": [
+            "div",
+            "header",
+            "span"
+          ],
+          "answer": "header"
+        }
+      ]
+    },
+    {
+      "id": "course-2",
+      "title": "JavaScript Essentials",
+      "level": "Beginner",
+      "duration": "4 hours",
+      "description": "Learn the JavaScript basics needed for interactive freelance projects and small product features.",
+      "lessons": [
+        "Variables",
+        "Functions",
+        "Arrays and objects"
+      ],
+      "quiz": [
+        {
+          "question": "Which keyword declares a block scoped variable?",
+          "options": [
+            "var",
+            "let",
+            "with"
+          ],
+          "answer": "let"
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "id": "certificate-1",
+      "userId": "freelancer-1",
+      "courseId": "course-1",
+      "title": "HTML Fundamentals Certificate",
+      "issuedAt": "2026-03-22T08:00:00.000Z",
+      "certificateNumber": "FF-FREE-COUR-240322",
+      "downloadUrl": "/api/uploads/certificates/demo-html-fundamentals.html",
+      "fileName": "demo-html-fundamentals.html"
+    }
+  ],
+  "internships": [
+    {
+      "id": "internship-1",
+      "title": "Frontend Product Intern",
+      "role": "Frontend Product Intern",
+      "company": "Nova Labs",
+      "salary": "Rs 18,000 / month",
+      "stipend": "Rs 18,000 / month",
+      "skills": [
+        "React",
+        "Figma",
+        "Communication"
+      ],
+      "description": "Collaborate with the product team on onboarding flows, polish reusable UI blocks, and support weekly design reviews.",
+      "applicantsCount": 4,
+      "clientId": "client-1",
+      "createdAt": "2026-04-02T08:00:00.000Z",
+      "updatedAt": "2026-04-16T18:04:49.081Z"
+    },
+    {
+      "id": "internship-2",
+      "title": "Full Stack Engineering Intern",
+      "role": "Full Stack Engineering Intern",
+      "company": "Orbit Stack",
+      "salary": "Rs 25,000 / month",
+      "stipend": "Rs 25,000 / month",
+      "skills": [
+        "Node.js",
+        "MongoDB",
+        "React",
+        "REST API"
+      ],
+      "description": "Support a delivery team building internal admin tools, fix API issues, and ship quality-of-life improvements across the stack.",
+      "applicantsCount": 1,
+      "clientId": "client-1",
+      "createdAt": "2026-04-05T08:00:00.000Z",
+      "updatedAt": "2026-04-16T08:57:05.537Z"
+    }
+  ],
+  "learningProgress": [
+    {
+      "id": "progress-1",
+      "userId": "freelancer-3",
+      "courseId": "course-1",
+      "completedLessons": [
+        "HTML structure"
+      ],
+      "progress": 33,
+      "completed": false
+    },
+    {
+      "id": "progress-2",
+      "userId": "freelancer-1",
+      "courseId": "course-1",
+      "completedLessons": [
+        "HTML structure",
+        "Semantic tags",
+        "Forms and accessibility"
+      ],
+      "progress": 100,
+      "completed": true
+    },
+    {
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-2",
+      "completedLessons": [
+        "Variables",
+        "Arrays and objects"
+      ],
+      "progress": 67,
+      "completed": false,
+      "updatedAt": "2026-04-16T18:17:19.965Z"
+    },
+    {
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-2",
+      "completedLessons": [
+        "Variables"
+      ],
+      "progress": 33,
+      "completed": false
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": "quiz-attempt-1",
+      "userId": "freelancer-1",
+      "courseId": "course-1",
+      "answers": [
+        "header"
+      ],
+      "score": 1,
+      "totalQuestions": 1,
+      "percentage": 100,
+      "passed": true,
+      "attemptedAt": "2026-03-22T07:30:00.000Z"
+    },
+    {
+      "id": "9efc1651-93c4-4d15-8346-bf4e632ff11a",
+      "userId": "675bb179-c6e3-48fc-a95c-4acfd4ae06bb",
+      "courseId": "course-2",
+      "answers": [
+        "let"
+      ],
+      "score": 1,
+      "totalQuestions": 1,
+      "percentage": 100,
+      "passed": true,
+      "attemptedAt": "2026-04-15T19:05:57.633Z"
+    },
+    {
+      "id": "f6e5e46d-7f36-4b8e-b7a3-4f72e888d922",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-1",
+      "answers": [
+        "div"
+      ],
+      "score": 0,
+      "totalQuestions": 1,
+      "percentage": 0,
+      "passed": false,
+      "attemptedAt": "2026-04-16T09:58:09.446Z"
+    },
+    {
+      "id": "e4da86f4-9858-49ee-90c0-834e0925f62c",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-2",
+      "answers": [
+        "let"
+      ],
+      "score": 1,
+      "totalQuestions": 1,
+      "percentage": 100,
+      "passed": true,
+      "attemptedAt": "2026-04-16T14:03:50.062Z"
+    },
+    {
+      "id": "1de1fe6c-31a8-4e1d-a24c-cabc0dad6a40",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-1",
+      "answers": [
+        "header"
+      ],
+      "score": 1,
+      "totalQuestions": 1,
+      "percentage": 100,
+      "passed": true,
+      "attemptedAt": "2026-04-16T18:02:51.686Z"
+    },
+    {
+      "id": "f98745cf-6e8f-4fd4-a5c4-54bc0ebde126",
+      "userId": "71566a1b-596e-4e5d-98f0-57102b32f490",
+      "courseId": "course-2",
+      "answers": [
+        "let"
+      ],
+      "score": 1,
+      "totalQuestions": 1,
+      "percentage": 100,
+      "passed": true,
+      "attemptedAt": "2026-04-16T18:18:27.503Z"
+    }
+  ]
+}
